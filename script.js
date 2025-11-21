@@ -7,23 +7,69 @@ document.addEventListener('DOMContentLoaded', () => {
         dateElement.textContent = today.toLocaleDateString('id-ID', options);
     }
 
-    // Mobile Menu Toggle
+    // Mobile Menu Toggle with Overlay
     const menuBtn = document.querySelector('.mobile-menu-btn');
-    const navContainer = document.querySelector('.nav-container');
+    const navMenu = document.querySelector('.nav-menu');
+    const navContainer = document.querySelector('.nav-container .container');
 
-    if (menuBtn && navContainer) {
-        menuBtn.addEventListener('click', () => {
-            navContainer.classList.toggle('active');
+    // Create overlay element if it doesn't exist
+    let overlay = document.querySelector('.nav-menu-overlay');
+    if (!overlay && menuBtn) {
+        overlay = document.createElement('div');
+        overlay.className = 'nav-menu-overlay';
+        document.body.appendChild(overlay);
+    }
+
+    if (menuBtn && navMenu) {
+        const toggleMenu = (open) => {
             const icon = menuBtn.querySelector('i');
-            if (icon) {
-                if (navContainer.classList.contains('active')) {
+            if (open) {
+                navMenu.classList.add('active');
+                overlay.classList.add('active');
+                if (icon) {
                     icon.classList.remove('fa-bars');
                     icon.classList.add('fa-times');
-                } else {
+                }
+            } else {
+                navMenu.classList.remove('active');
+                overlay.classList.remove('active');
+                if (icon) {
                     icon.classList.remove('fa-times');
                     icon.classList.add('fa-bars');
                 }
             }
+        };
+
+        // Menu button click (header)
+        menuBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            toggleMenu(!navMenu.classList.contains('active'));
+        });
+
+        // Nav container click for pseudo-element button
+        if (navContainer && window.innerWidth <= 768) {
+            navContainer.addEventListener('click', (e) => {
+                // Check if click is on left side (where pseudo-element is)
+                const rect = navContainer.getBoundingClientRect();
+                if (e.clientX - rect.left < 60) {
+                    toggleMenu(!navMenu.classList.contains('active'));
+                }
+            });
+        }
+
+        // Overlay click
+        if (overlay) {
+            overlay.addEventListener('click', () => {
+                toggleMenu(false);
+            });
+        }
+
+        // Menu link click
+        const navLinks = navMenu.querySelectorAll('a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                toggleMenu(false);
+            });
         });
     }
 

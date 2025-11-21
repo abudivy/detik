@@ -1,0 +1,30 @@
+/* Hide header logo and elements on mobile, only show sticky nav logo */
+@media (max-width: 768px) {
+    /* Hide header logo */
+    .header-main .logo {
+        display: none !important;
+    }
+    
+    /* Hide search and auth buttons in header on mobile */
+    .header-main .search-container,
+    .header-main .auth-buttons {
+        display: none !important;
+    }
+    
+    /* Hide entire header-main on mobile */
+    .header-main {
+        display: none !important;
+    }
+    
+    /* Make sure sticky logo in nav is visible */
+    .sticky-logo {
+        display: block !important;
+        font-size: 28px;
+        font-weight: 900;
+        color: #0066cc;
+    }
+    
+    .sticky-logo span {
+        color: #ff6600;
+    }
+}

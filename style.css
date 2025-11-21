@@ -1499,4 +1499,166 @@ footer {
         font-size: 13px;
         padding: 8px 16px;
     }
+}/* Mobile Menu - Slide from Left */
+@media (max-width: 768px) {
+    .mobile-menu-btn {
+        display: block;
+        order: -1;
+        position: relative;
+        z-index: 1001;
+    }
+
+    .nav-container {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        background: var(--white);
+    }
+
+    .nav-container .container {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .sticky-logo {
+        display: block !important;
+    }
+
+    /* Menu slides from left */
+    .nav-menu {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        top: 0;
+        left: -280px;
+        width: 280px;
+        height: 100vh;
+        background: var(--white);
+        padding: 20px 0;
+        box-shadow: 2px 0 20px rgba(0, 0, 0, 0.2);
+        overflow-y: auto;
+        transition: left 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        z-index: 1002;
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+    .nav-menu a {
+        padding: 15px 25px;
+        border-bottom: 1px solid var(--border-color);
+        font-size: 15px;
+        text-align: left;
+        transition: all 0.2s ease;
+        color: var(--text-color);
+        display: block;
+    }
+
+    .nav-menu a:first-child {
+        margin-top: 20px;
+    }
+
+    .nav-menu a:hover,
+    .nav-menu a.active {
+        background: #f8f9fa;
+        padding-left: 35px;
+        color: var(--primary-color);
+    }
+
+    .nav-menu a::after {
+        display: none;
+    }
+
+    /* Dark overlay */
+    .nav-menu-overlay {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.5);
+        z-index: 999;
+        transition: opacity 0.3s ease;
+    }
+
+    .nav-menu-overlay.active {
+        display: block;
+    }
+}/* Sticky Mobile Menu Button in Nav Container */
+@media (max-width: 768px) {
+    .nav-container .container::before {
+        content: '\f0c9';
+        font-family: 'Font Awesome 6 Free';
+        font-weight: 900;
+        font-size: 20px;
+        color: #333;
+        cursor: pointer;
+        padding: 10px 15px;
+        background: #f5f5f5;
+        border-radius: 6px;
+        margin-right: 15px;
+        transition: all 0.3s ease;
+    }
+
+    .nav-container .container:hover::before {
+        background: #e0e0e0;
+    }
+
+    .nav-container .container {
+        display: flex;
+        align-items: center;
+    }
+    
+    .nav-container {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        background: var(--white);
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+}
+/* Hide header mobile button on mobile, only show nav-container button */
+@media (max-width: 768px) {
+    /* Hide mobile menu button in header */
+    .header-main .mobile-menu-btn {
+        display: none !important;
+    }
+    
+    /* Make sure nav-container button is always visible */
+    .nav-container .container::before {
+        display: block;
+    }
+}
+/* Hide header logo and elements on mobile, only show sticky nav logo */
+@media (max-width: 768px) {
+    /* Hide header logo */
+    .header-main .logo {
+        display: none !important;
+    }
+    
+    /* Hide search and auth buttons in header on mobile */
+    .header-main .search-container,
+    .header-main .auth-buttons {
+        display: none !important;
+    }
+    
+    /* Hide entire header-main on mobile */
+    .header-main {
+        display: none !important;
+    }
+    
+    /* Make sure sticky logo in nav is visible */
+    .sticky-logo {
+        display: block !important;
+        font-size: 28px;
+        font-weight: 900;
+        color: #0066cc;
+    }
+    
+    .sticky-logo span {
+        color: #ff6600;
+    }
 }

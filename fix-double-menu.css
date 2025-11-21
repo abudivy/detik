@@ -1,0 +1,12 @@
+/* Hide header mobile button on mobile, only show nav-container button */
+@media (max-width: 768px) {
+    /* Hide mobile menu button in header */
+    .header-main .mobile-menu-btn {
+        display: none !important;
+    }
+    
+    /* Make sure nav-container button is always visible */
+    .nav-container .container::before {
+        display: block;
+    }
+}
