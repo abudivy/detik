@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DetikClone - Berita Terkini & Terpercaya</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="top-bar">
+            <div class="container">
+                <span id="current-date"><i class="far fa-calendar-alt"></i> Senin, 1 Januari 2024</span>
+                <div class="top-links">
+                    <a href="page.html">Tentang Kami</a>
+                    <a href="page.html">Redaksi</a>
+                    <a href="page.html">Pedoman Media Siber</a>
+                    <a href="page.html">Karir</a>
+                </div>
+            </div>
+        </div>
+        <div class="container header-main">
+            <div class="mobile-menu-btn"><i class="fas fa-bars"></i></div>
+            <a href="index.html" class="logo">detik<span>clone</span></a>
+
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" placeholder="Cari berita, tokoh, atau peristiwa...">
+                    <i class="fas fa-search search-icon"></i>
+                </div>
+            </div>
+
+            <div class="auth-buttons">
+                <a href="#" class="btn btn-outline">Masuk</a>
+                <a href="#" class="btn btn-primary">Daftar MPC</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="nav-container">
+        <div class="container">
+            <a href="index.html" class="sticky-logo">detik<span>clone</span></a>
+            <div class="nav-menu">
+                <a href="index.html" class="active">Home</a>
+                <a href="category.html">News</a>
+                <a href="category.html">Finance</a>
+                <a href="category.html">Teknologi</a>
+                <a href="category.html">Enterprise</a>
+                <a href="category.html">Sport</a>
+                <a href="category.html">Sepakbola</a>
+                <a href="category.html">Otomotif</a>
+                <a href="category.html">Travel</a>
+                <a href="category.html">Food</a>
+                <a href="category.html">Health</a>
+                <a href="category.html">Wolipop</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breaking News Ticker -->
+    <div class="ticker-wrap">
+        <div class="container" style="display:flex; height:100%; align-items:center;">
+            <div class="ticker-label">BREAKING NEWS</div>
+            <div class="ticker-content">
+                <div class="ticker-item"><a href="single.html">Gempa M 5.6 Guncang Cianjur, Terasa hingga Jakarta</a>
+                </div>
+                <div class="ticker-item"><a href="single.html">Timnas Indonesia Lolos ke 16 Besar Piala Asia 2024</a>
+                </div>
+                <div class="ticker-item"><a href="single.html">Harga Emas Antam Hari Ini Turun Rp 5.000 per Gram</a>
+                </div>
+                <div class="ticker-item"><a href="single.html">Prakiraan Cuaca: Hujan Lebat Berpotensi Guyur Jabodetabek
+                        Sore Ini</a></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Trending Tags -->
+    <div class="trending-tags">
+        <div class="container">
+            <span class="tag-label"><i class="fas fa-chart-line"></i> TRENDING:</span>
+            <a href="tag.html" class="tag-item">#Pilpres2024</a>
+            <a href="tag.html" class="tag-item">#TimnasDay</a>
+            <a href="tag.html" class="tag-item">#BanjirJakarta</a>
+            <a href="tag.html" class="tag-item">#CryptoCrash</a>
+            <a href="tag.html" class="tag-item">#ResepViral</a>
+        </div>
+    </div>
+
+    <div class="container main-content">
+        <!-- Left Column: News -->
+        <div class="news-column">
+
+            <!-- Headline Grid -->
+            <div class="headline-section">
+                <div class="headline-grid">
+                    <div class="headline-main">
+                        <a href="single.html">
+                            <div class="img-wrapper">
+                                <img src="https://picsum.photos/800/600?random=1" alt="Headline Image">
+                            </div>
+                            <div class="headline-overlay">
+                                <span class="meta-tag">Nasional</span>
+                                <h2 class="headline-title">Presiden Resmikan Jembatan Terpanjang di Asia Tenggara
+                                    Hari
+                                    Ini</h2>
+                                <div class="headline-meta"><i class="far fa-clock"></i> 20 Menit yang lalu</div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="headline-sub">
+                        <div class="headline-small">
+                            <a href="single.html">
+                                <div class="img-wrapper">
+                                    <img src="https://picsum.photos/400/300?random=2" alt="Sub Headline">
+                                </div>
+                                <div class="headline-overlay">
+                                    <span class="meta-tag">Sport</span>
+                                    <h3 class="headline-title">Timnas Siap Tempur Lawan Jepang</h3>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="headline-small">
+                            <a href="single.html">
+                                <div class="img-wrapper">
+                                    <img src="https://picsum.photos/400/300?random=3" alt="Sub Headline">
+                                </div>
+                                <div class="headline-overlay">
+                                    <span class="meta-tag">Finance</span>
+                                    <h3 class="headline-title">IHSG Diprediksi Menguat Hari Ini</h3>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Latest News List -->
+            <div class="section-header">
+                <h3 class="section-title">Berita Terbaru</h3>
+                <a href="category.html" class="section-link">Lihat Semua <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <div class="article-list">
+                <!-- Article 1 -->
+                <article class="article-item">
+                    <div class="article-thumb">
+                        <a href="single.html"><img src="https://picsum.photos/300/200?random=4" alt="Thumb"></a>
+                    </div>
+                    <div class="article-content">
+                        <a href="single.html">
+                            <h3 class="article-title">Harga Cabai Rawit Meroket Jelang Akhir Tahun, Pedagang
+                                Mengeluh
+                            </h3>
+                        </a>
+                        <div class="article-excerpt">Kenaikan harga bahan pokok kembali terjadi menjelang akhir
+                            tahun.
+                            Kali ini harga cabai rawit tembus Rp 100.000 per kg.</div>
+                        <div class="article-meta">
+                            <span class="category-label">Finance</span>
+                            <span><i class="far fa-clock"></i> 1 Jam yang lalu</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="article-item">
+                    <div class="article-thumb">
+                        <a href="single.html"><img src="https://picsum.photos/300/200?random=5" alt="Thumb"></a>
+                    </div>
+                    <div class="article-content">
+                        <a href="single.html">
+                            <h3 class="article-title">Review Smartphone Terbaru: Kamera Super Jernih Harga
+                                Terjangkau
+                            </h3>
+                        </a>
+                        <div class="article-excerpt">Smartphone terbaru keluaran brand X ini menawarkan spesifikasi
+                            gahar dengan harga yang ramah di kantong pelajar.</div>
+                        <div class="article-meta">
+                            <span class="category-label">Teknologi</span>
+                            <span><i class="far fa-clock"></i> 2 Jam yang lalu</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="article-item">
+                    <div class="article-thumb">
+                        <a href="single.html"><img src="https://picsum.photos/300/200?random=6" alt="Thumb"></a>
+                    </div>
+                    <div class="article-content">
+                        <a href="single.html">
+                            <h3 class="article-title">Resep Nasi Goreng Kampung Spesial untuk Sarapan Keluarga</h3>
+                        </a>
+                        <div class="article-excerpt">Bingung mau masak apa untuk sarapan? Coba resep nasi goreng
+                            kampung
+                            yang simpel namun lezat ini.</div>
+                        <div class="article-meta">
+                            <span class="category-label">Food</span>
+                            <span><i class="far fa-clock"></i> 3 Jam yang lalu</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article 4 -->
+                <article class="article-item">
+                    <div class="article-thumb">
+                        <a href="single.html"><img src="https://picsum.photos/300/200?random=7" alt="Thumb"></a>
+                    </div>
+                    <div class="article-content">
+                        <a href="single.html">
+                            <h3 class="article-title">Wisata Alam Tersembunyi di Jawa Barat yang Wajib Dikunjungi
+                            </h3>
+                        </a>
+                        <div class="article-excerpt">Jawa Barat menyimpan banyak surga tersembunyi. Berikut 5
+                            destinasi
+                            wisata alam yang belum banyak diketahui orang.</div>
+                        <div class="article-meta">
+                            <span class="category-label">Travel</span>
+                            <span><i class="far fa-clock"></i> 4 Jam yang lalu</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Recommendation Section -->
+            <div class="recommendation-section">
+                <div class="section-header">
+                    <h3 class="section-title">Rekomendasi untuk Anda</h3>
+                    <a href="#" class="section-link">Selengkapnya <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="recommendation-grid">
+                    <!-- Item 1 -->
+                    <div class="recommendation-card">
+                        <div class="recommendation-thumb">
+                            <a href="single.html"><img src="https://picsum.photos/300/200?random=10" alt="Rec 1"></a>
+                        </div>
+                        <div class="recommendation-category">detikInet</div>
+                        <a href="single.html">
+                            <h4 class="recommendation-title">Foto Mencengangkan Bagian Dalam Benda Sehari-Hari Saat
+                                Dibelah</h4>
+                        </a>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="recommendation-card">
+                        <div class="recommendation-thumb">
+                            <a href="single.html"><img src="https://picsum.photos/300/200?random=11" alt="Rec 2"></a>
+                        </div>
+                        <div class="recommendation-category">detikSulsel</div>
+                        <a href="single.html">
+                            <h4 class="recommendation-title">6 Fakta Kerangka Manusia Dalam Pohon Aren yang Ternyata
+                                Jasad Yuda Prawira</h4>
+                        </a>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="recommendation-card">
+                        <div class="recommendation-thumb">
+                            <a href="single.html"><img src="https://picsum.photos/300/200?random=12" alt="Rec 3"></a>
+                        </div>
+                        <div class="recommendation-category">detikJateng</div>
+                        <a href="single.html">
+                            <h4 class="recommendation-title">Sederet Fakta Baru Tewasnya Dosen Wanita Untag Semarang
+                            </h4>
+                        </a>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="recommendation-card">
+                        <div class="recommendation-thumb">
+                            <a href="single.html"><img src="https://picsum.photos/300/200?random=13" alt="Rec 4"></a>
+                        </div>
+                        <div class="recommendation-category">detikBali</div>
+                        <a href="single.html">
+                            <h4 class="recommendation-title">Terungkap! Kelicikan Bripda Waldi yang Diduga
+                                Perkosa-Bunuh
+                                Dosen di Jambi</h4>
+                        </a>
+                    </div>
+                    <!-- Item 5 -->
+                    <div class="recommendation-card">
+                        <div class="recommendation-thumb">
+                            <a href="single.html"><img src="https://picsum.photos/300/200?random=14" alt="Rec 5"></a>
+                        </div>
+                        <div class="recommendation-category">Sepakbola</div>
+                        <a href="single.html">
+                            <h4 class="recommendation-title">FAM Malaysia Didenda AFC</h4>
+                        </a>
+                    </div>
+                    <!-- Item 6 -->
+                    <div class="recommendation-card">
+                        <div class="recommendation-thumb">
+                            <a href="single.html"><img src="https://picsum.photos/300/200?random=15" alt="Rec 6"></a>
+                        </div>
+                        <div class="recommendation-category">detikFinance</div>
+                        <a href="single.html">
+                            <h4 class="recommendation-title">Ini Bocoran Kenaikan Upah Minimum 2026</h4>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Separator Article 1 -->
+            <div class="separator-article">
+                <div class="separator-thumb">
+                    <a href="single.html"><img src="https://picsum.photos/400/250?random=16" alt="Separator 1"></a>
+                </div>
+                <div class="separator-content">
+                    <a href="single.html">
+                        <h3 class="separator-title">Momen Jokowi Duduk Sebelahan dengan Mike Bloomberg Saat Gala
+                            Dinner
+                        </h3>
+                    </a>
+                    <div class="separator-meta">1 jam yang lalu</div>
+                </div>
+            </div>
+
+            <!-- Video Section -->
+            <div class="video-section">
+                <div class="section-header">
+                    <h3 class="section-title">Video Terpopuler</h3>
+                    <a href="#" class="section-link">Ke Halaman Video <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="video-grid">
+                    <!-- Video 1 -->
+                    <div class="video-card">
+                        <div class="video-thumb">
+                            <a href="single.html">
+                                <img src="https://picsum.photos/300/200?random=17" alt="Video 1">
+                                <div class="video-overlay"><i class="fas fa-play-circle play-icon"></i></div>
+                                <div class="video-duration">01:22</div>
+                            </a>
+                        </div>
+                        <a href="single.html">
+                            <h4 class="video-title">Video: Rizki Pesepakbola yang Dibawa ke Kamboja Bakal
+                                Dipulangkan ke
+                                Bandung</h4>
+                        </a>
+                        <div class="video-meta">35 menit yang lalu</div>
+                    </div>
+                    <!-- Video 2 -->
+                    <div class="video-card">
+                        <div class="video-thumb">
+                            <a href="single.html">
+                                <img src="https://picsum.photos/300/200?random=18" alt="Video 2">
+                                <div class="video-overlay"><i class="fas fa-play-circle play-icon"></i></div>
+                                <div class="video-duration">01:14</div>
+                            </a>
+                        </div>
+                        <a href="single.html">
+                            <h4 class="video-title">Video: Kemendiktisaintek Rancang Aturan Afiliasi Ganda buat
+                                Diaspora
+                            </h4>
+                        </a>
+                        <div class="video-meta">1 jam yang lalu</div>
+                    </div>
+                    <!-- Video 3 -->
+                    <div class="video-card">
+                        <div class="video-thumb">
+                            <a href="single.html">
+                                <img src="https://picsum.photos/300/200?random=19" alt="Video 3">
+                                <div class="video-overlay"><i class="fas fa-play-circle play-icon"></i></div>
+                                <div class="video-duration">31:54</div>
+                            </a>
+                        </div>
+                        <a href="single.html">
+                            <h4 class="video-title">Upaya Eri Cahyadi Menggaet Turis lewat "Surabaya Holiday Super
+                                Sale"
+                            </h4>
+                        </a>
+                        <div class="video-meta">4 jam yang lalu</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Separator Article 2 -->
+            <div class="separator-article">
+                <div class="separator-thumb">
+                    <a href="single.html"><img src="https://picsum.photos/400/250?random=20" alt="Separator 2"></a>
+                </div>
+                <div class="separator-content">
+                    <a href="single.html">
+                        <h3 class="separator-title">Wujudkan Nataru Aman, Kapolri Minta Jajaran Perkuat Sinergi dan
+                            Kolaborasi</h3>
+                    </a>
+                    <div class="separator-meta">5 menit yang lalu</div>
+                </div>
+            </div>
+
+            <div style="text-align:center; margin-top:40px;">
+                <a href="#" id="load-more-btn" class="btn btn-outline" style="width: 100%; display: block;">Lihat
+                    Berita
+                    Lainnya</a>
+            </div>
+
+        </div>
+
+        <!-- Right Column: Sidebar -->
+        <aside class="sidebar-column">
+
+            <!-- Tabbed Widget -->
+            <div class="sidebar-widget">
+                <div class="tab-nav">
+                    <div class="tab-btn active" data-tab="tab-popular">Terpopuler</div>
+                    <div class="tab-btn" data-tab="tab-recent">Terbaru</div>
+                </div>
+
+                <!-- Tab 1: Popular -->
+                <div id="tab-popular" class="tab-content active">
+                    <div class="popular-list">
+                        <div class="popular-item">
+                            <div class="popular-number"></div>
+                            <div class="popular-info">
+                                <a href="single.html">
+                                    <h4>Viral! Aksi Heroik Polisi Selamatkan Kucing di Jalan Tol</h4>
+                                </a>
+                                <div class="popular-meta">detikNews</div>
+                            </div>
+                        </div>
+                        <div class="popular-item">
+                            <div class="popular-number"></div>
+                            <div class="popular-info">
+                                <a href="single.html">
+                                    <h4>Daftar Harga BBM Terbaru per 1 November 2024</h4>
+                                </a>
+                                <div class="popular-meta">detikFinance</div>
+                            </div>
+                        </div>
+                        <div class="popular-item">
+                            <div class="popular-number"></div>
+                            <div class="popular-info">
+                                <a href="single.html">
+                                    <h4>Jadwal Lengkap Liga Inggris Pekan Ini</h4>
+                                </a>
+                                <div class="popular-meta">detikSport</div>
+                            </div>
+                        </div>
+                        <div class="popular-item">
+                            <div class="popular-number"></div>
+                            <div class="popular-info">
+                                <a href="single.html">
+                                    <h4>Cara Mudah Membuat SKCK Online, Cek Syaratnya</h4>
+                                </a>
+                                <div class="popular-meta">detikNews</div>
+                            </div>
+                        </div>
+                        <div class="popular-item">
+                            <div class="popular-number"></div>
+                            <div class="popular-info">
+                                <a href="single.html">
+                                    <h4>5 Makanan yang Baik untuk Kesehatan Jantung</h4>
+                                </a>
+                                <div class="popular-meta">detikHealth</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 2: Recent -->
+                <div id="tab-recent" class="tab-content">
+                    <div class="popular-list">
+                        <div class="popular-item">
+                            <div class="popular-info">
+                                <a href="single.html">
+                                    <h4>Berita Terbaru 1: Update Situasi Terkini</h4>
+                                </a>
+                                <div class="popular-meta">Baru saja</div>
+                            </div>
+                        </div>
+                        <div class="popular-item">
+                            <div class="popular-info">
+                                <a href="single.html">
+                                    <h4>Berita Terbaru 2: Perkembangan Kasus X</h4>
+                                </a>
+                                <div class="popular-meta">5 menit lalu</div>
+                            </div>
+                        </div>
+                        <div class="popular-item">
+                            <div class="popular-info">
+                                <a href="single.html">
+                                    <h4>Berita Terbaru 3: Hasil Pertandingan Y</h4>
+                                </a>
+                                <div class="popular-meta">10 menit lalu</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ad Placeholder -->
+            <div class="sidebar-widget"
+                style="text-align:center; background:#f0f0f0; height:300px; display:flex; align-items:center; justify-content:center; color:#aaa; flex-direction:column;">
+                <i class="fas fa-ad" style="font-size:30px; margin-bottom:10px;"></i>
+                <p>Space Iklan 300x250</p>
+            </div>
+
+            <!-- Newsletter Widget -->
+            <div class="sidebar-widget">
+                <div class="widget-header">
+                    <h3 class="widget-title">Newsletter</h3>
+                </div>
+                <div style="padding:20px;">
+                    <p style="font-size:13px; color:#666; margin-bottom:15px;">Dapatkan berita pilihan editor setiap
+                        hari langsung ke email Anda.</p>
+                    <input type="email" placeholder="Email Anda"
+                        style="width:100%; padding:10px; border:1px solid #ddd; border-radius:4px; margin-bottom:10px;">
+                    <button class="btn btn-primary" style="width:100%;">Berlangganan</button>
+                </div>
+            </div>
+
+        </aside>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>detik<span>clone</span></h2>
+                    <p>Bagian dari Detik Network. Media online terpercaya yang menyajikan berita terbaru, akurat,
+                        dan
+                        berimbang dari seluruh Indonesia dan Dunia.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Kategori</h3>
+                    <ul>
+                        <li><a href="category.html">News</a></li>
+                        <li><a href="category.html">Finance</a></li>
+                        <li><a href="category.html">Teknologi</a></li>
+                        <li><a href="category.html">Entertaiment</a></li>
+                        <li><a href="category.html">Sport</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Layanan</h3>
+                    <ul>
+                        <li><a href="#">Pasang Mata</a></li>
+                        <li><a href="#">Adsmart</a></li>
+                        <li><a href="#">Forum</a></li>
+                        <li><a href="#">detikEvent</a></li>
+                        <li><a href="#">Trans Snow World</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Informasi</h3>
+                    <ul>
+                        <li><a href="page.html">Redaksi</a></li>
+                        <li><a href="page.html">Pedoman Media Siber</a></li>
+                        <li><a href="page.html">Karir</a></li>
+                        <li><a href="page.html">Kotak Pos</a></li>
+                        <li><a href="page.html">Info Iklan</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2024 DetikClone. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
